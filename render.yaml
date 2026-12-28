@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: house-price-jasim
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && cd frontend && npm install && npm run build
+    startCommand: gunicorn --chdir backend app:app --bind 0.0.0.0:$PORT --timeout 180
+    healthCheckPath: /api/health

@@ -43,6 +43,7 @@ function localPredict(body) {
     predicted_price_lakh: Math.round(price * 100) / 100,
     predicted_price_rupees: Math.round(price * 100000),
     model: modelData.model,
+    input: body,
     created_at: new Date().toLocaleString('en-IN'),
     note: 'Estimate only, not a guaranteed selling price.',
   };

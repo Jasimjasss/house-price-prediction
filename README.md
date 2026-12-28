@@ -1,3 +1,13 @@
+---
+title: PriceNest AI House Price Prediction
+emoji: 🏠
+colorFrom: blue
+colorTo: green
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # 🏠 PriceNest AI — House Price Prediction
 
 Professional full-stack web application that estimates Bengaluru house prices
